@@ -1,6 +1,6 @@
 FROM alpine:latest
 
-ARG PB_VERSION=0.43.3
+ARG PB_VERSION=0.44.0
 
 RUN apk add --no-cache unzip ca-certificates bash
 
